@@ -1,9 +1,5 @@
 # Actividad 2.3
 
-Isaac Cabria Diez  
-DAW  
-19/11/2026
-
 ## Parte A. Ampliar Apache con módulos
 
 ### 1. Lista los módulos activos con apache2ctl -M y explica para qué sirven cinco de ellos.
